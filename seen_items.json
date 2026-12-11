@@ -53,6 +53,12 @@
   "source": "Hugging Face Blog",
   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments"
  },
+ "https://huggingface.co/blog/allenai/google-cloud-neurips": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Hugging Face Blog",
+  "title": "Training the next Olmo with Google Cloud TPUs"
+ },
  "https://huggingface.co/blog/allenai/molmoweb2": {
   "category": "ai",
   "seen": "2026-12-03T14:24:06.436548+00:00",
@@ -89,12 +95,6 @@
   "source": "Hugging Face Blog",
   "title": "XYBench: Helping with the problem behind the question"
  },
- "https://huggingface.co/blog/decision": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Hugging Face Blog",
-  "title": "Decision Models in Hugging Face"
- },
  "https://huggingface.co/blog/ggml-org/llama-cpp-v1": {
   "category": "ai",
   "seen": "2026-11-13T19:09:01.368136+00:00",
@@ -118,12 +118,6 @@
   "seen": "2026-12-08T01:53:41.864822+00:00",
   "source": "Hugging Face Blog",
   "title": "Harness Adapters for All, Now!"
- },
- "https://huggingface.co/blog/hub-gcp-marketplace": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Hugging Face Blog",
-  "title": "Pay for Hugging Face Hub with your Google Cloud Account"
  },
  "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026": {
   "category": "ai",
@@ -197,6 +191,12 @@
   "source": "Hugging Face Blog",
   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton"
  },
+ "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Hugging Face Blog",
+  "title": "The Open Data Behind Nemotron Models"
+ },
  "https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place": {
   "category": "ai",
   "seen": "2026-11-13T19:09:01.368136+00:00",
@@ -214,6 +214,12 @@
   "seen": "2026-11-11T19:12:15.380230+00:00",
   "source": "Hugging Face Blog",
   "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model"
+ },
+ "https://huggingface.co/blog/qvac/transcribepsy2": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Hugging Face Blog",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU"
  },
  "https://huggingface.co/blog/qvac/visionpsy2-blog": {
   "category": "ai",
@@ -286,6 +292,24 @@
   "seen": "2026-12-02T10:01:33.817818+00:00",
   "source": "Simon Willison (LLMs)",
   "title": "ty 1.0"
+ },
+ "https://simonwillison.net/2026/Dec/10/claude-model-4/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Simon Willison (LLMs)",
+  "title": "Quoting Claude Model 4"
+ },
+ "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Simon Willison (LLMs)",
+  "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)"
+ },
+ "https://simonwillison.net/2026/Dec/10/sqlite-utils/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Simon Willison (LLMs)",
+  "title": "sqlite-utils 4.3"
  },
  "https://simonwillison.net/2026/Dec/2/datasette-charts/": {
   "category": "ai",
@@ -430,24 +454,6 @@
   "seen": "2026-11-11T19:12:15.380230+00:00",
   "source": "Simon Willison (LLMs)",
   "title": "llm-gemini 0.36"
- },
- "https://simonwillison.net/2026/Nov/10/muse-ember/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Simon Willison (LLMs)",
-  "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember"
- },
- "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Simon Willison (LLMs)",
-  "title": "Quoting Prompting Claude Fable 5.2"
- },
- "https://simonwillison.net/2026/Nov/10/yonkers-rises/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Simon Willison (LLMs)",
-  "title": "Yonkers Rises"
  },
  "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/": {
   "category": "ai",
@@ -689,53 +695,11 @@
   "source": "Simon Willison (LLMs)",
   "title": "Week Progress"
  },
- "https://simonwillison.net/2026/Nov/9/llm-anthropic/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Simon Willison (LLMs)",
-  "title": "llm-anthropic 0.31"
- },
- "https://simonwillison.net/2026/Nov/9/mysterious-beeps/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Simon Willison (LLMs)",
-  "title": "Locating the source of a mysterious beep with Claude"
- },
- "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "TechCrunch AI",
-  "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks"
- },
- "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "TechCrunch AI",
-  "title": "Google broadens its AI hardware portfolio with two new specialized chips"
- },
- "https://techcrunch.com/2026/11/10/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "TechCrunch AI",
-  "title": "Nvidia CEO Jensen Huang\u2019s affair with alleged Chinese spy: a timeline"
- },
  "https://techcrunch.com/2026/11/10/nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn/": {
   "category": "ai",
   "seen": "2026-11-11T19:12:15.380230+00:00",
   "source": "TechCrunch AI",
   "title": "Nvidia\u2019s crisis has corporate governance experts reaching for the popcorn"
- },
- "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "TechCrunch AI",
-  "title": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google"
- },
- "https://techcrunch.com/2026/11/10/psi-is-trying-to-make-a-business-out-of-ai-driven-scientific-discovery/": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "TechCrunch AI",
-  "title": "PSI is trying to make a business out of AI-driven scientific discovery"
  },
  "https://techcrunch.com/2026/11/11/databricks-new-ai-agent-tells-ceo-ali-ghodsi-the-unvarnished-truth/": {
   "category": "ai",
@@ -1421,6 +1385,36 @@
   "source": "TechCrunch AI",
   "title": "Nvidia just issued a slew of new warnings about problems with its business"
  },
+ "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "TechCrunch AI",
+  "title": "Gemini in Chrome can now automatically apply saved AI skills"
+ },
+ "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "TechCrunch AI",
+  "title": "Google engineer resigns over \u2018reckless pace of AI development\u2019"
+ },
+ "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "TechCrunch AI",
+  "title": "Here is Jensen Huang\u2019s plan to stop Nvidia chip diversion"
+ },
+ "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "TechCrunch AI",
+  "title": "Instinct brings its AI agent to Google Messages with RCS support"
+ },
+ "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "TechCrunch AI",
+  "title": "Nvidia\u2019s stock gives back its Huang bump entirely"
+ },
  "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/": {
   "category": "ai",
   "seen": "2026-11-20T19:34:30.061214+00:00",
@@ -1463,12 +1457,6 @@
   "source": "The Hacker News",
   "title": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access"
  },
- "https://thehackernews.com/2026/11/attackers-exploit-ahsaycbs-flaws-to.html": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Hacker News",
-  "title": "Attackers Exploit AhsayCBS Flaws to Deploy Sandbox-Evading Python Backdoor"
- },
  "https://thehackernews.com/2026/11/attackers-exploit-unrealircd-flaw-that.html": {
   "category": "security",
   "seen": "2026-11-14T17:37:33.269178+00:00",
@@ -1480,24 +1468,6 @@
   "seen": "2026-11-20T19:34:30.061214+00:00",
   "source": "The Hacker News",
   "title": "Bazuka Android Malware Uses Fake Screen Overlays to Hide Credential Theft and Device Control"
- },
- "https://thehackernews.com/2026/11/beyond-alert-case-for-rich-network-data.html": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Hacker News",
-  "title": "Beyond the Alert: The Case for Rich Network Data"
- },
- "https://thehackernews.com/2026/11/binance-warns-of-ios-sandbox-escape.html": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Hacker News",
-  "title": "Binance Warns of iOS Sandbox Escape That Could Expose Crypto Wallet Keys, No Fix Confirmed"
- },
- "https://thehackernews.com/2026/11/blind-eagle-uses-fake-court-notices-to.html": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Hacker News",
-  "title": "Blind Eagle Uses Fake Court Notices to Deliver Remote Access Trojan Across Latin America"
  },
  "https://thehackernews.com/2026/11/citrix-patches-12-netscaler-and-secure.html": {
   "category": "security",
@@ -1600,12 +1570,6 @@
   "seen": "2026-11-13T19:09:01.368136+00:00",
   "source": "The Hacker News",
   "title": "FBI Says North Korean Hackers Stole Over $400 Million in Crypto Using Deepfake Video Calls"
- },
- "https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Hacker News",
-  "title": "Fireworks AI Breach Widens to Expose Customer Billing Data and Incomplete Model Weights"
  },
  "https://thehackernews.com/2026/11/flash-chip-attack-bypasses-tpm-lockout.html": {
   "category": "security",
@@ -1991,6 +1955,12 @@
   "source": "The Hacker News",
   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months"
  },
+ "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Hacker News",
+  "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+ },
  "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": {
   "category": "security",
   "seen": "2026-12-03T14:24:06.436548+00:00",
@@ -2087,6 +2057,12 @@
   "source": "The Hacker News",
   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing"
  },
+ "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Hacker News",
+  "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+ },
  "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": {
   "category": "security",
   "seen": "2026-12-03T14:24:06.436548+00:00",
@@ -2104,6 +2080,12 @@
   "seen": "2026-12-08T01:53:41.864822+00:00",
   "source": "The Hacker News",
   "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware"
+ },
+ "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Hacker News",
+  "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws"
  },
  "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
   "category": "security",
@@ -2140,6 +2122,18 @@
   "seen": "2026-12-10T02:19:30.090944+00:00",
   "source": "The Hacker News",
   "title": "The Top 5 Predictions for AI Penetration Testing in 2027"
+ },
+ "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Hacker News",
+  "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories"
+ },
+ "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Hacker News",
+  "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace"
  },
  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": {
   "category": "security",
@@ -2195,12 +2189,6 @@
   "source": "BleepingComputer",
   "title": "Microsoft fixes audio issues caused by September security updates"
  },
- "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-2026-patch-tuesday-fixes-1-235-flaws-outlook-zero-day/": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "BleepingComputer",
-  "title": "Microsoft November 2026 Patch Tuesday fixes 1,235 flaws, Outlook zero-day"
- },
  "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/": {
   "category": "security",
   "seen": "2026-12-03T14:24:06.436548+00:00",
@@ -2230,12 +2218,6 @@
   "seen": "2026-11-20T19:34:30.061214+00:00",
   "source": "BleepingComputer",
   "title": "N-able says recent security breach led to major service outage"
- },
- "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5132061-and-kb5131087-cumulative-updates-released/": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "BleepingComputer",
-  "title": "Windows 11 KB5132061 & KB5131087 cumulative updates released"
  },
  "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": {
   "category": "security",
@@ -2315,12 +2297,6 @@
   "source": "BleepingComputer",
   "title": "Bell Canada says 'agentic' hacker stole enterprise customer data"
  },
- "https://www.bleepingcomputer.com/news/security/binance-warns-of-ios-flaw-that-could-leak-crypto-wallet-secrets/": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "BleepingComputer",
-  "title": "Binance warns of iOS flaw that could leak crypto wallet secrets"
- },
  "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/": {
   "category": "security",
   "seen": "2026-11-16T21:35:33.334617+00:00",
@@ -2381,12 +2357,6 @@
   "source": "BleepingComputer",
   "title": "Critical NGINX \u2018NGINX2Root\u2019 bugs let attackers hijack servers"
  },
- "https://www.bleepingcomputer.com/news/security/critical-xen-orchestra-auth-bypass-flaw-exploited-to-hijack-vm-servers/": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "BleepingComputer",
-  "title": "Critical Xen Orchestra auth bypass flaw exploited to hijack VM servers"
- },
  "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": {
   "category": "security",
   "seen": "2026-12-05T19:50:03.354486+00:00",
@@ -2434,6 +2404,12 @@
   "seen": "2026-11-11T19:12:15.380230+00:00",
   "source": "BleepingComputer",
   "title": "eBPF Rootkits: Why Underground Actors Are Taking Notice"
+ },
+ "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "BleepingComputer",
+  "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls"
  },
  "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/": {
   "category": "security",
@@ -2627,6 +2603,12 @@
   "source": "BleepingComputer",
   "title": "Microsoft Entra Connect Health flaw exploited to steal tenant data"
  },
+ "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "BleepingComputer",
+  "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks"
+ },
  "https://www.bleepingcomputer.com/news/security/microsofts-agent-framework-pypi-package-compromised-to-steal-credentials/": {
   "category": "security",
   "seen": "2026-11-18T19:55:21.351525+00:00",
@@ -2674,6 +2656,18 @@
   "seen": "2026-11-24T21:52:50.762740+00:00",
   "source": "BleepingComputer",
   "title": "New Inception extortion gang launches large-scale vishing campaign"
+ },
+ "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "BleepingComputer",
+  "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks"
+ },
+ "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "BleepingComputer",
+  "title": "New TurnTag ICS malware changed settings in attacks on water utilities"
  },
  "https://www.bleepingcomputer.com/news/security/new-windows-signdrop-zero-day-gives-hackers-system-privileges/": {
   "category": "security",
@@ -2759,12 +2753,6 @@
   "source": "BleepingComputer",
   "title": "Radware discloses breach exposing customer cloud access keys"
  },
- "https://www.bleepingcomputer.com/news/security/ransomware-recovery-is-now-a-client-retention-metric/": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "BleepingComputer",
-  "title": "Ransomware recovery is now a client retention metric"
- },
  "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/": {
   "category": "security",
   "seen": "2026-11-26T20:52:58.528030+00:00",
@@ -2776,6 +2764,12 @@
   "seen": "2026-11-17T20:25:18.159175+00:00",
   "source": "BleepingComputer",
   "title": "Researchers hijack Hugging Face account for popular Kokoro AI model"
+ },
+ "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "BleepingComputer",
+  "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people"
  },
  "https://www.bleepingcomputer.com/news/security/shinyhunters-resurfaces-after-fbi-arrests-uses-old-pgp-keys-as-proof/": {
   "category": "security",
@@ -2975,6 +2969,12 @@
   "source": "CISA Advisories",
   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog"
  },
+ "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "CISA Advisories",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog"
+ },
  "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01": {
   "category": "security",
   "seen": "2026-11-12T19:29:13.934475+00:00",
@@ -3101,6 +3101,30 @@
   "source": "CISA Advisories",
   "title": "Siemens Mendix OIDC Provider"
  },
+ "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "CISA Advisories",
+  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition"
+ },
+ "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "CISA Advisories",
+  "title": "Dynon SkyView HDX EFIS"
+ },
+ "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "CISA Advisories",
+  "title": "Sunhillo Sureline"
+ },
+ "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "CISA Advisories",
+  "title": "Systerel S2OPC"
+ },
  "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01": {
   "category": "security",
   "seen": "2026-12-02T10:01:33.817818+00:00",
@@ -3112,12 +3136,6 @@
   "seen": "2026-12-02T10:01:33.817818+00:00",
   "source": "CISA Advisories",
   "title": "OFFIS DCMTK (DICOM Toolkit)"
- },
- "https://www.darkreading.com/application-security/ai-reverse-engineering-apps": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Dark Reading",
-  "title": "AI Makes Reverse Engineering Mainstream Software &amp; Malware Far Easier"
  },
  "https://www.darkreading.com/application-security/critical-php-flaws-code-execution-panic-php2shell": {
   "category": "security",
@@ -3172,12 +3190,6 @@
   "seen": "2026-12-01T00:55:41.648669+00:00",
   "source": "Dark Reading",
   "title": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights"
- },
- "https://www.darkreading.com/cyber-risk/ai-coding-agents-leak-secrets-github": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Dark Reading",
-  "title": "AI Coding Agents Leak Thousands of Secrets to GitHub"
  },
  "https://www.darkreading.com/cyber-risk/ai-raises-stakes-cyber-resilience": {
   "category": "security",
@@ -3238,6 +3250,12 @@
   "seen": "2026-11-25T20:59:46.693396+00:00",
   "source": "Dark Reading",
   "title": "Satellites Have a Ground-Level Cybersecurity Problem"
+ },
+ "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Dark Reading",
+  "title": "Sharing Isn't Caring: Break One System, Chill a Whole Industry"
  },
  "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": {
   "category": "security",
@@ -3310,6 +3328,12 @@
   "seen": "2026-12-10T02:19:30.090944+00:00",
   "source": "Dark Reading",
   "title": "'Dolos' AI Attack Hides Malicious Instructions Inside Images"
+ },
+ "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Dark Reading",
+  "title": "Emperador Ransomware Attack Spills From One Company to Another"
  },
  "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack": {
   "category": "security",
@@ -3407,6 +3431,12 @@
   "source": "Dark Reading",
   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond"
  },
+ "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Dark Reading",
+  "title": "Researchers Trick Offensive AI Agents Into Playing Video Games"
+ },
  "https://www.darkreading.com/cybersecurity-operations/security-words-matter": {
   "category": "security",
   "seen": "2026-11-20T19:34:30.061214+00:00",
@@ -3442,6 +3472,12 @@
   "seen": "2026-11-23T23:19:41.749073+00:00",
   "source": "Dark Reading",
   "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal"
+ },
+ "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Dark Reading",
+  "title": "Who Knew DNA Could Secure Data Storage?"
  },
  "https://www.darkreading.com/ics-ot-security/assess-ot-incident-response-preparedness": {
   "category": "security",
@@ -3569,6 +3605,12 @@
   "source": "Dark Reading",
   "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP"
  },
+ "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Dark Reading",
+  "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses"
+ },
  "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc": {
   "category": "security",
   "seen": "2026-11-24T21:52:50.762740+00:00",
@@ -3683,6 +3725,12 @@
   "source": "PYMNTS",
   "title": "Japan\u2019s Top Insurers See Cyber Claims More Than Double Amid AI Hacking Surge"
  },
+ "https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/": {
+  "category": "financial",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "PYMNTS",
+  "title": "Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers"
+ },
  "https://www.pymnts.com/cybersecurity/2026/openai-weighed-5-billion-deal-for-ai-behavior-firm-goodfire/": {
   "category": "financial",
   "seen": "2026-11-16T21:35:33.334617+00:00",
@@ -3713,6 +3761,12 @@
   "source": "PYMNTS",
   "title": "AI Helps Merchants Stop Holiday Fraud Without Losing Good Customers"
  },
+ "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/google-warns-ai-fuels-surge-in-romance-scams-and-copycat-online-stores/": {
+  "category": "financial",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "PYMNTS",
+  "title": "Google Warns AI Fuels Surge in Romance Scams and Copycat Online Stores"
+ },
  "https://www.pymnts.com/earnings/2026/alibaba-ceo-says-ai-investments-now-deliver-clear-returns/": {
   "category": "financial",
   "seen": "2026-11-19T19:54:34.624023+00:00",
@@ -3736,12 +3790,6 @@
   "seen": "2026-11-24T21:52:50.762740+00:00",
   "source": "PYMNTS",
   "title": "Zoom Focuses on AI-Driven Automation Amid Enterprise Growth"
- },
- "https://www.pymnts.com/legal/2026/lame-duck-congress-faces-deadline-on-cybersecurity-and-ai-safety-bills/": {
-  "category": "financial",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "PYMNTS",
-  "title": "Lame Duck Congress Faces Deadline on Cybersecurity and AI Safety Bills"
  },
  "https://www.pymnts.com/legal/bank-regulation/2026/federal-bank-regulators-trade-strict-rulebooks-for-loose-guardrails/": {
   "category": "financial",
@@ -3784,6 +3832,12 @@
   "seen": "2026-11-21T18:39:18.282175+00:00",
   "source": "PYMNTS",
   "title": "AI Vendors Ditch Seat Licenses for Per-Agent Pricing"
+ },
+ "https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/": {
+  "category": "financial",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "PYMNTS",
+  "title": "AI\u2019s Latest Releases Target the Cost of Getting Work Done"
  },
  "https://www.pymnts.com/news/artificial-intelligence/2026/alibaba-takes-on-anthropic-with-new-qwen-ai-model/": {
   "category": "financial",
@@ -3881,12 +3935,6 @@
   "source": "PYMNTS",
   "title": "Etsy Rewrites AI Training Terms After Sellers Close Shops"
  },
- "https://www.pymnts.com/news/artificial-intelligence/2026/eu-draft-law-links-ai-shopping-agents-autonomy-to-commercial-incentives/": {
-  "category": "financial",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "PYMNTS",
-  "title": "EU Draft Law Links AI Shopping Agents\u2019 Autonomy to Commercial Incentives"
- },
  "https://www.pymnts.com/news/artificial-intelligence/2026/federal-reserve-michael-barr-ai-warning-puts-bank-credit-denials-under-scrutiny/": {
   "category": "financial",
   "seen": "2026-11-18T19:55:21.351525+00:00",
@@ -3898,12 +3946,6 @@
   "seen": "2026-11-13T19:09:01.368136+00:00",
   "source": "PYMNTS",
   "title": "Fed\u2019s Barr Warns AI Could Lower Prices While Concentrating Market Power"
- },
- "https://www.pymnts.com/news/artificial-intelligence/2026/google-debuts-gemini-ai-agent-healthcare-operations/": {
-  "category": "financial",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "PYMNTS",
-  "title": "Google Debuts Gemini AI Agent for Healthcare Operations"
  },
  "https://www.pymnts.com/news/artificial-intelligence/2026/instacart-tests-ads-in-ai-shopping-assistant-clementine/": {
   "category": "financial",
@@ -4133,12 +4175,6 @@
   "source": "PYMNTS",
   "title": "Paysafe Enlists Altimetrik to Boost System Reliability"
  },
- "https://www.pymnts.com/smbs/2026/fiservs-clover-adds-ai-tools-to-help-small-businesses-reach-ecommerce-shoppers/": {
-  "category": "financial",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "PYMNTS",
-  "title": "Fiserv\u2019s Clover Adds AI Tools to Help Small Businesses Reach eCommerce Shoppers"
- },
  "https://www.pymnts.com/technology/2026/microsoft-outlook-outage-exposes-tech-dependencies-chief-financial-officers-are-not-pricing/": {
   "category": "financial",
   "seen": "2026-11-13T19:09:01.368136+00:00",
@@ -4162,24 +4198,6 @@
   "seen": "2026-11-23T23:19:41.749073+00:00",
   "source": "The Verge AI",
   "title": "Nvidia CEO Jensen Huang is back. What happens next?"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Verge AI",
-  "title": "ChatGPT is getting verified AI \u2018Business Agents\u2019"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1030709/anthropic-has-its-own-ai-powered-office-suite-now": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Verge AI",
-  "title": "Anthropic has its own AI-powered office suite now"
- },
- "https://www.theverge.com/ai-artificial-intelligence/1030787/google-gemini-4-carbon-public-rollout": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Verge AI",
-  "title": "Google releases Gemini 4 Carbon with agent \u2018swarm\u2019 feature"
  },
  "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy": {
   "category": "ai",
@@ -4469,12 +4487,6 @@
   "source": "The Verge AI",
   "title": "Nothing offers a full look at its AI earbuds and charging case"
  },
- "https://www.theverge.com/games/1030994/big-walk-independent-games-festival-igf-ai": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Verge AI",
-  "title": "The indie game community is in disarray over AI and Big Walk"
- },
  "https://www.theverge.com/games/1032085/gdc-festival-of-gaming-annual-survey-ai-layoffs": {
   "category": "ai",
   "seen": "2026-11-12T19:29:13.934475+00:00",
@@ -4492,6 +4504,12 @@
   "seen": "2026-11-22T18:59:11.919860+00:00",
   "source": "The Verge AI",
   "title": "Binding of Isaac developer removes AI music from Repentance Plus"
+ },
+ "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Verge AI",
+  "title": "Google\u2019s new Gemini transcription models are built right into the app"
  },
  "https://www.theverge.com/podcast/1031260/nvidia-jensen-huang-resign-china-spy-scandal-ai-chips-trump": {
   "category": "ai",
@@ -4528,6 +4546,12 @@
   "seen": "2026-12-05T19:50:03.354486+00:00",
   "source": "The Verge AI",
   "title": "How to train your robot, with Odyssey CEO Oliver Cameron"
+ },
+ "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Verge AI",
+  "title": "Meet the man who designed Anthropic\u2019s wild corporate structure"
  },
  "https://www.theverge.com/policy/1034527/openai-csam-classifier": {
   "category": "ai",
@@ -4594,12 +4618,6 @@
   "seen": "2026-11-25T20:59:46.693396+00:00",
   "source": "The Verge AI",
   "title": "FCC signs off on SpaceX\u2019s plan to put up to 1 million data center satellites into space"
- },
- "https://www.theverge.com/tech/1030838/ebay-ai-agents-meta-muse-agentic-shopping": {
-  "category": "ai",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "The Verge AI",
-  "title": "eBay appears to have shut the door on third-party AI agents"
  },
  "https://www.theverge.com/tech/1031505/adobe-max-2026-sneaks-experiments-ai": {
   "category": "ai",
@@ -4805,6 +4823,24 @@
   "source": "The Verge AI",
   "title": "Matthew Prince\u2019s security warning has turned X into crypto vs. Cloudflare"
  },
+ "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Verge AI",
+  "title": "Cryptography for normies"
+ },
+ "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Verge AI",
+  "title": "Jensen Huang says Nvidia will \u2018retain ownership\u2019 of AI cloud systems to combat chip smuggling"
+ },
+ "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
+  "category": "ai",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "The Verge AI",
+  "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude"
+ },
  "https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks": {
   "category": "security",
   "seen": "2026-11-23T23:19:41.749073+00:00",
@@ -4859,12 +4895,6 @@
   "source": "Wiz Security Blog",
   "title": "NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know"
  },
- "https://www.wiz.io/blog/cyber-model-arena-ai-benchmark": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Wiz Security Blog",
-  "title": "How to Evaluate AI Agent Cybersecurity Capabilities"
- },
  "https://www.wiz.io/blog/fedramp-vdr-ver-event-key-takeaways": {
   "category": "security",
   "seen": "2026-11-24T21:52:50.762740+00:00",
@@ -4888,6 +4918,12 @@
   "seen": "2026-11-16T21:35:33.334617+00:00",
   "source": "Wiz Security Blog",
   "title": "Introducing the Wiz AI Security Agent"
+ },
+ "https://www.wiz.io/blog/introducing-wiz-dev-companion": {
+  "category": "security",
+  "seen": "2026-12-11T05:12:39.943463+00:00",
+  "source": "Wiz Security Blog",
+  "title": "Meet Wiz Dev Companion, security that works inside your coding agent"
  },
  "https://www.wiz.io/blog/introducing-wiz-for-saas-security": {
   "category": "security",
@@ -4924,12 +4960,6 @@
   "seen": "2026-11-26T20:52:58.528030+00:00",
   "source": "Wiz Security Blog",
   "title": "A Feast for AI: What Wiz Agents are Thankful For"
- },
- "https://www.wiz.io/blog/wiz-and-ismap-for-japan-public-sector": {
-  "category": "security",
-  "seen": "2026-11-10T19:15:52.291097+00:00",
-  "source": "Wiz Security Blog",
-  "title": "Wiz and ISMAP: Building the Foundation for Japan's Public Sector"
  },
  "https://www.wiz.io/blog/wiz-at-reinvent-2026": {
   "category": "security",
@@ -4988,8 +5018,14 @@
  "kev:CVE-2025-42884": {
   "seen": "2026-11-20T19:34:30.061214+00:00"
  },
+ "kev:CVE-2026-0342": {
+  "seen": "2026-12-11T05:12:39.943463+00:00"
+ },
  "kev:CVE-2026-103406": {
   "seen": "2026-11-25T20:59:46.693396+00:00"
+ },
+ "kev:CVE-2026-105519": {
+  "seen": "2026-12-11T05:12:39.943463+00:00"
  },
  "kev:CVE-2026-111560": {
   "seen": "2026-11-11T19:12:15.380230+00:00"
@@ -5069,6 +5105,9 @@
  "kev:CVE-2026-136716": {
   "seen": "2026-11-27T20:38:10.010077+00:00"
  },
+ "kev:CVE-2026-136858": {
+  "seen": "2026-12-11T05:12:39.943463+00:00"
+ },
  "kev:CVE-2026-139934": {
   "seen": "2026-12-04T20:15:06.339433+00:00"
  },
@@ -5083,6 +5122,9 @@
  },
  "kev:CVE-2026-145717": {
   "seen": "2026-12-10T02:19:30.090944+00:00"
+ },
+ "kev:CVE-2026-147577": {
+  "seen": "2026-12-11T05:12:39.943463+00:00"
  },
  "kev:CVE-2026-20320": {
   "seen": "2026-11-11T19:12:15.380230+00:00"
