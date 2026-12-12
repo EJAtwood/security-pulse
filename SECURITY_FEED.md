@@ -1,5 +1,5 @@
 # 🛡️ Security Pulse
-**Generated:** 2026-12-11 05:12 UTC
+**Generated:** 2026-12-12 05:00 UTC
 
 Daily vulnerability, threat, AI-model, and financial-sector news from multiple sources.
 
@@ -7,277 +7,238 @@ Daily vulnerability, threat, AI-model, and financial-sector news from multiple s
 
 ## 🔴 Known Exploited Vulnerabilities (CISA KEV)
 
-### 🆕 [CVE-2026-136858](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) — JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability
-*JetBrains TeamCity · Added 2026-12-10*
+### 🆕 [CVE-2026-140097](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) — Vite Improper Encoding or Escaping of Output Vulnerability
+*Vite Vite · Added 2026-12-11*
 
-JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Suc…
-
-### 🆕 🏦 [CVE-2026-147577](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability
-*Fortinet FortiAnalyzer and FortiManager · Added 2026-12-10*
-
-Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.
-
-### 🆕 🏦 [CVE-2026-0342](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability
-*Palo Alto Networks PAN-OS · Added 2026-12-10*
-
-Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthor…
-
-### 🆕 [CVE-2026-105519](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) — Microsoft Windows Improper Resolution of Path Equivalence Vulnerability
-*Microsoft Windows · Added 2026-12-10*
-
-Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected app…
+Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.
 
 ---
 
 ## 🛡️ Vulnerabilities & Threats
 
-### 🆕 [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
-*BleepingComputer*
-
-An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware…
-
-### 🆕 [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/)
-*BleepingComputer*
-
-Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]
-
-### 🆕 [Researchers Trick Offensive AI Agents Into Playing Video Games](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games)
+### 🆕 [International Police Take Down Chaos Ransomware, Arrest 4](https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4)
 *Dark Reading*
 
-The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.
+It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.
 
-### 🆕 [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/)
+### 🆕 [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 *BleepingComputer*
 
-A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]
+Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]
 
-### 🆕 [Who Knew DNA Could Secure Data Storage?](https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage)
-*Dark Reading*
-
-New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.
-
-### 🆕 [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
+### 🆕 [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
 *BleepingComputer*
 
-Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]
+Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]
 
-### 🆕 [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/)
+### 🆕 [NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys](https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys)
+*Dark Reading*
+
+The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.
+
+### 🆕 [GitHub Tightens Security For Development Workflows, But Threats Persist](https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist)
+*Dark Reading*
+
+Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.
+
+### 🆕 [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
 *BleepingComputer*
 
-The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will…
+The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]
 
-### 🆕 [Sharing Isn't Caring: Break One System, Chill a Whole Industry](https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk)
-*Dark Reading*
+### 🆕 [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
+*BleepingComputer*
 
-Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.
+Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitra…
 
-### 🆕 [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html)
+### 🆕 [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
+*BleepingComputer*
+
+Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a us…
+
+### 🆕 [Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data](https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html)
 *The Hacker News*
 
-A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a cas…
+Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f…
 
-### 🆕 [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html)
-*The Hacker News*
-
-Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been describ…
-
-### 🆕 [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html)
-*The Hacker News*
-
-How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up help…
-
-### 🆕 [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html)
-*The Hacker News*
-
-Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. Th…
-
-### 🆕 [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another)
-*Dark Reading*
-
-The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.
-
-### 🆕 [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html)
-*The Hacker News*
-
-Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel featu…
-
-### 🆕 [Meet Wiz Dev Companion, security that works inside your coding agent](https://www.wiz.io/blog/introducing-wiz-dev-companion)
+### 🆕 [Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor](https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor)
 *Wiz Security Blog*
 
-Wiz Dev Companion is now in public preview for Claude Code, Cursor, Copilot, and Codex. It checks the code your agent writes while the agent is writing it, so the agent can fix issues in the session before they can reach…
+Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.
 
-### 🆕 [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### 🆕 [Introducing Wiz Supply Chain Gateway](https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway)
+*Wiz Security Blog*
+
+AI coding agents install open-source packages at machine speed, creating new supply chain risks. Learn how Wiz Supply Chain Gateway blocks malicious npm and PyPI packages at install time using your policies and Wiz threa…
+
+### 🆕 [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
+*The Hacker News*
+
+Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CV…
+
+### 🆕 [Inside Pentera Apps: How an AI Agent Reasons Through an Attack](https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html)
+*The Hacker News*
+
+Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would ac…
+
+### 🆕 [GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories](https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html)
+*The Hacker News*
+
+The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.…
+
+### 🆕 [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
 *CISA Advisories*
 
-CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vuln…
+CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of…
 
-### 🆕 [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
-*CISA Advisories*
+### 🆕 [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
+*The Hacker News*
 
-View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor…
-
-### 🆕 [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
-*CISA Advisories*
-
-View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo S…
-
-### 🆕 [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
-*CISA Advisories*
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Au…
-
-### 🆕 [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
-*CISA Advisories*
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The followi…
-
-### 🆕 [Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses)
-*Dark Reading*
-
-Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.
+A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. T…
 
 ---
 
 ## 🤖 AI News & Model Releases
 
-### 🆕 [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
+### 🆕 [Zoox co-founder’s newest project is a shape-shifting delivery robot](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
 *TechCrunch AI*
 
-Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.
+Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.
 
-### 🆕 [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/)
+### 🆕 [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)
 *Simon Willison (LLMs)*
 
-sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for cr…
+Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLi…
 
-### 🆕 [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/)
+### 🆕 [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)
+*The Verge AI*
+
+Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach…
+
+### 🆕 [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)
 *Simon Willison (LLMs)*
 
-Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using…
+GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neo…
 
-### 🆕 [The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)
-*The Verge AI*
-
-Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released…
-
-### 🆕 [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing)
-*The Verge AI*
-
-Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling. In remarks prepared for a closed-door hearing before the US House Intelligence Committee, Huang sa…
-
-### 🆕 [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
-*TechCrunch AI*
-
-The embattled Nvidia CEO testified in Congress for the third time this month.
-
-### 🆕 [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
-*TechCrunch AI*
-
-After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its "reckless pace of AI development."
-
-### 🆕 [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)
-*The Verge AI*
-
-Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, "deliver higher accura…
-
-### 🆕 [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
-*Hugging Face Blog*
-
-### 🆕 [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
-*TechCrunch AI*
-
-You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.
-
-### 🆕 [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai)
-*The Verge AI*
-
-Last week, the federal government said that AI companies had found weaknesses in some of the cryptography that protects the internet. Details have been spotty. With a seemingly never-ending slew of government announcemen…
-
-### 🆕 [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/)
-*TechCrunch AI*
-
-The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.
-
-### 🆕 [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
-*Hugging Face Blog*
-
-### 🆕 [Meet the man who designed Anthropic’s wild corporate structure](https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei)
-*The Verge AI*
-
-Today, I’m talking with Noah Feldman, the Harvard Law professor who helped design Anthropic’s extremely unusual corporate structure, which features a Long-Term Benefit Trust (LTBT) that can hire and fire the majority of…
-
-### 🆕 [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
-*Hugging Face Blog*
-
-### 🆕 [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/)
+### 🆕 [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/)
 *Simon Willison (LLMs)*
 
-If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore…
+Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in…
+
+### 🆕 [SpaceX is building a 64-foot wall around its data center. Will it stop complaints?](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
+*TechCrunch AI*
+
+SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?
+
+### 🆕 [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)
+*The Verge AI*
+
+OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…
+
+### 🆕 [SpaceX-inspired heat pump startup raises $320M to cool data centers](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
+*TechCrunch AI*
+
+Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.
+
+### 🆕 [Sex, drugs, and security clearances: The trouble with nationalizing AI](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
+*TechCrunch AI*
+
+U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI…
+
+### 🆕 [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+*TechCrunch AI*
+
+"I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."
+
+### 🆕 [The minimalist phones are starting to figure it out](https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore)
+*The Verge AI*
+
+For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light…
+
+### 🆕 [Meta’s Muse Charm is a little too cute](https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review)
+*The Verge AI*
+
+The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of…
+
+### 🆕 🏦 [Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang)
+*The Verge AI*
+
+Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. "Companies and executives shouldn't be able to…
+
+### 🆕 [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/)
+*Simon Willison (LLMs)*
+
+Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to…
 
 ---
 
 ## 🏦 Financial Sector Watch
 
-### 🆕 [Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers](https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/)
+### 🆕 [Rent the Runway Boosts Engagement With AI-Powered Personalization and Virtual Try-ons](https://www.pymnts.com/earnings/2026/rent-the-runway-boosts-engagement-with-ai-powered-personalization-and-virtual-try-ons/)
 *PYMNTS*
 
-Microsoft has announced a security update for Internet Information Systems (IIS) on supported versions of Windows and Windows Server, saying in a blog post that it has rated this vulnerability Critical because it is bein…
+Rent the Runway has seen its new offerings in artificial intelligence (AI)-powered discovery boost engagement among its customers, the company said in a Thursday (Dec. 10) press release reporting its results for the quar…
 
-### 🆕 [Google Warns AI Fuels Surge in Romance Scams and Copycat Online Stores](https://www.pymnts.com/cybersecurity/fraud-prevention/2026/google-warns-ai-fuels-surge-in-romance-scams-and-copycat-online-stores/)
+### 🆕 [SharkNinja Uses AI to Track Social Chatter](https://www.pymnts.com/news/artificial-intelligence/2026/sharkninja-uses-ai-to-track-social-chatter/)
 *PYMNTS*
 
-Five online scam trends have been evolving or making seasonal appearances during the second half of the year, Google said in a Thursday (Dec. 10) blog post. In one trend, scammers have made their fake business outreach s…
+SharkNinja sells in dozens of product categories, and online shoppers struggled to compare options or find the right accessories, enterprise software company Salesforce said in a June customer story. SharkNinja’s answer…
 
-### 🆕 [AI’s Latest Releases Target the Cost of Getting Work Done](https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/)
+### 🆕 [Rakuten Securities to Pay $12 Each to 2.7 Million Clients After Data Breach](https://www.pymnts.com/cybersecurity/2026/rakuten-securities-to-pay-12-each-to-2-7-million-clients-after-data-breach/)
 *PYMNTS*
 
-The frontier labs held back this week, with no new flagship models from OpenAI, Google or Anthropic, and the action moved to the back office. Microsoft and Cohere released new speech-to-text models, Meta cut the price of…
+Japanese online brokerage Rakuten Securities will make a one-time payment of 2,000 yen (about $12) each to 2.7 million clients who were impacted by a November data breach, Bloomberg reported Friday (Dec. 11). Rakuten Sec…
+
+### 🆕 [Meta Boots $10 Billion Instinct From WhatsApp](https://www.pymnts.com/news/artificial-intelligence/2026/meta-boots-10-billion-instinct-from-whatsapp/)
+*PYMNTS*
+
+Anyone who texts Instinct on WhatsApp to rebook a flight or find a dinner table will get no reply after Monday (Dec. 14). Meta is removing Instinct, a personal artificial intelligence agent that people text or call to ha…
 
 **Also relevant from today's threat feeds:**
 
-- [CVE-2026-147577 — Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) — *CISA KEV*
-- [CVE-2026-0342 — Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) — *CISA KEV*
+- [Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang) — *The Verge AI*
 
 ---
 
 ## 📚 Earlier Articles (last 48h)
 
-- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — *Hugging Face Blog*
-- [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) — *Hugging Face Blog*
-- [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/) — *Simon Willison (LLMs)*
-- [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/) — *Simon Willison (LLMs)*
-- [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/) — *Simon Willison (LLMs)*
-- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/) — *Simon Willison (LLMs)*
-- [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/) — *Simon Willison (LLMs)*
-- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/) — *TechCrunch AI*
-- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/) — *TechCrunch AI*
-- [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/) — *TechCrunch AI*
-- [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) — *TechCrunch AI*
-- [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) — *TechCrunch AI*
-- [26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian](https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html) — *The Hacker News*
-- [New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs](https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html) — *The Hacker News*
-- [Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root](https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html) — *The Hacker News*
-- [Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign](https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html) — *The Hacker News*
-- [The Top 5 Predictions for AI Penetration Testing in 2027](https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html) — *The Hacker News*
-- [Bare metal host Latitude.sh breach led to customer server hacks](https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/) — *BleepingComputer*
-- [ClickFix attacks install OpenCode AI agent to steal victim’s data](https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/) — *BleepingComputer*
-- [HashiCorp confirms Terraform cloud breach, suspends services](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/) — *BleepingComputer*
-- [What Social Engineering Attacks in 2026 Taught Us About Identity Security](https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/) — *BleepingComputer*
-- [Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE](https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/) — *BleepingComputer*
-- [CISA Adds Six Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog) — *CISA Advisories*
-- ['Dolos' AI Attack Hides Malicious Instructions Inside Images](https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images) — *Dark Reading*
-- [Fortra Confirms Cobalt Strike Disruption Was a Cyberattack](https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack) — *Dark Reading*
-- [South Korea, Singapore, Hong Kong Scramble Following Financial Breaches](https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches) — *Dark Reading*
-- [Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation](https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation) — *Dark Reading*
-- [Linux Bug Enables Sandbox Escape in Claude Cowork](https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork) — *Dark Reading*
-- [Portable, Private or Permissioned? How CFOs Should Sort Corporate Data for AI](https://www.pymnts.com/back-office/cfo/2026/portable-private-or-permissioned-how-cfos-should-sort-corporate-data-for-ai/) — *PYMNTS*
-- [Global Insurance Regulators Flag Rising AI Cyber and Liability Risks](https://www.pymnts.com/cybersecurity/2026/global-insurance-regulators-flag-rising-ai-cyber-and-liability-risks/) — *PYMNTS*
-- [White House Recruits Cybersecurity Engineers to Deploy AI Against Cyber Threats](https://www.pymnts.com/cybersecurity/2026/white-house-recruits-cybersecurity-engineers-to-deploy-ai-against-cyber-threats/) — *PYMNTS*
-- [Microsoft’s AI Cuts Collection Costs by a Third](https://www.pymnts.com/news/b2b-payments/2026/microsofts-ai-cuts-collection-costs-by-a-third/) — *PYMNTS*
-- [New York governor says she made ‘over 500’ reforms with the help of AI](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms) — *The Verge AI*
-- [The transition to post-quantum cryptography is urgent but confusing](https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing) — *The Verge AI*
-- [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations) — *The Verge AI*
-- [Google is rolling out its Gemini AI agent for work](https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis) — *The Verge AI*
-- [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare) — *The Verge AI*
-- [NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know](https://www.wiz.io/blog/cve-2026-142748-asp-net-framework-remote-code-execution-vulnerability) — *Wiz Security Blog*
-- [Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX](https://www.wiz.io/blog/wiz-openvex) — *Wiz Security Blog*
+- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — *Hugging Face Blog*
+- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — *Hugging Face Blog*
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — *Hugging Face Blog*
+- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) — *Simon Willison (LLMs)*
+- [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) — *Simon Willison (LLMs)*
+- [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/) — *Simon Willison (LLMs)*
+- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/) — *TechCrunch AI*
+- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) — *TechCrunch AI*
+- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) — *TechCrunch AI*
+- [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) — *TechCrunch AI*
+- [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/) — *TechCrunch AI*
+- [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) — *The Hacker News*
+- [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) — *The Hacker News*
+- [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html) — *The Hacker News*
+- [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html) — *The Hacker News*
+- [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html) — *The Hacker News*
+- [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/) — *BleepingComputer*
+- [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) — *BleepingComputer*
+- [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) — *BleepingComputer*
+- [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/) — *BleepingComputer*
+- [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) — *BleepingComputer*
+- [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog) — *CISA Advisories*
+- [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01) — *CISA Advisories*
+- [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03) — *CISA Advisories*
+- [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05) — *CISA Advisories*
+- [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06) — *CISA Advisories*
+- [Sharing Isn't Caring: Break One System, Chill a Whole Industry](https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk) — *Dark Reading*
+- [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another) — *Dark Reading*
+- [Researchers Trick Offensive AI Agents Into Playing Video Games](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games) — *Dark Reading*
+- [Who Knew DNA Could Secure Data Storage?](https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage) — *Dark Reading*
+- [Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses) — *Dark Reading*
+- [Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers](https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/) — *PYMNTS*
+- [Google Warns AI Fuels Surge in Romance Scams and Copycat Online Stores](https://www.pymnts.com/cybersecurity/fraud-prevention/2026/google-warns-ai-fuels-surge-in-romance-scams-and-copycat-online-stores/) — *PYMNTS*
+- [AI’s Latest Releases Target the Cost of Getting Work Done](https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/) — *PYMNTS*
+- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model) — *The Verge AI*
+- [Meet the man who designed Anthropic’s wild corporate structure](https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei) — *The Verge AI*
+- [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai) — *The Verge AI*
+- [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing) — *The Verge AI*
+- [The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants) — *The Verge AI*
+- [Meet Wiz Dev Companion, security that works inside your coding agent](https://www.wiz.io/blog/introducing-wiz-dev-companion) — *Wiz Security Blog*
