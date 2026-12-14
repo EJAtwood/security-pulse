@@ -1,5 +1,5 @@
 # 🛡️ Security Pulse
-**Generated:** 2026-12-13 03:52 UTC
+**Generated:** 2026-12-14 03:09 UTC
 
 Daily vulnerability, threat, AI-model, and financial-sector news from multiple sources.
 
@@ -7,97 +7,83 @@ Daily vulnerability, threat, AI-model, and financial-sector news from multiple s
 
 ## 🛡️ Vulnerabilities & Threats
 
-### 🆕 [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/)
+### 🆕 [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/)
 *BleepingComputer*
 
-Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]
+Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]
 
-### 🆕 [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/)
-*BleepingComputer*
-
-AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driv…
-
-### 🆕 🏦 [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/)
-*BleepingComputer*
-
-AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why sec…
-
-### 🆕 [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html)
+### 🆕 [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html)
 *The Hacker News*
 
-A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger…
-
-### 🆕 [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html)
-*The Hacker News*
-
-A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly. HCP Terraform is the company's hosted Terra…
-
-### 🆕 [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html)
-*The Hacker News*
-
-Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,…
-
-### 🆕 [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html)
-*The Hacker News*
-
-Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…
+A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns…
 
 ---
 
 ## 🤖 AI News & Model Releases
 
-### 🆕 [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/)
+### 🆕 [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
 *Simon Willison (LLMs)*
 
-Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to "Sign in with B…
+shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web…
 
-### 🆕 [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/)
+### 🆕 [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
 *Simon Willison (LLMs)*
 
-Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protoco…
+It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'l…
 
-### 🆕 [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+### 🆕 [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
 *TechCrunch AI*
 
-The news is ostensibly unrelated to accusations about Mercor's business in China.
+Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
 
-### 🆕 [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games)
-*The Verge AI*
-
-Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessm…
-
-### 🆕 [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+### 🆕 [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
 *TechCrunch AI*
 
-Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
+Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
 
-### 🆕 [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+### 🆕 [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
 *TechCrunch AI*
 
-OpenAI reportedly missed most of its revenue targets in November.
+These videos echo Viking-inspired imagery that lingers around far-right political movements.
 
-### 🆕 [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures)
-*The Verge AI*
+### 🆕 [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+*TechCrunch AI*
 
-OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed…
-
-### 🆕 [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman)
-*The Verge AI*
-
-Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of pro…
+Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
 
 ---
 
 ## 🏦 Financial Sector Watch
 
-**Also relevant from today's threat feeds:**
+### 🆕 [Visa Reports 15% Jump in Black Friday Fraud Attempts](https://www.pymnts.com/cybersecurity/fraud-prevention/2026/visa-reports-15-percent-jump-in-black-friday-fraud-attempts/)
+*PYMNTS*
 
-- [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/) — *BleepingComputer*
+Artificial intelligence has allowed scammers to step up their efforts during this year’s holiday shopping season. As The New York Times (NYT) reported Sunday (Dec. 13), AI tools have allowed scammers to target much large…
+
+### 🆕 [Computer Prices Jump 10.5% Amid Rising AI Demand](https://www.pymnts.com/news/artificial-intelligence/2026/computer-prices-jump-10-5-percent-amid-rising-ai-demand/)
+*PYMNTS*
+
+The artificial intelligence industry’s demand for memory chips has reportedly driven up personal computer prices at the fastest rate ever. An analysis published Sunday (Dec. 13) by the Financial Times (FT) showed compute…
 
 ---
 
 ## 📚 Earlier Articles (last 48h)
 
+- [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) — *Simon Willison (LLMs)*
+- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — *Simon Willison (LLMs)*
+- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — *TechCrunch AI*
+- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — *TechCrunch AI*
+- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) — *TechCrunch AI*
+- [HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html) — *The Hacker News*
+- [Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps](https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html) — *The Hacker News*
+- [Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory](https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html) — *The Hacker News*
+- [NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html) — *The Hacker News*
+- [AI-powered cyberattacks can be disrupted by Tetris, Breakout](https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/) — *BleepingComputer*
+- [EVE Online data breach exposes players' real-world identities](https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/) — *BleepingComputer*
+- [Mobile Apps Are on the Front Line of Financial Cybercrime](https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/) — *BleepingComputer*
+- [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman) — *The Verge AI*
+- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) — *The Verge AI*
+- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) — *The Verge AI*
 - [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) — *Simon Willison (LLMs)*
 - [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) — *Simon Willison (LLMs)*
 - [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) — *Simon Willison (LLMs)*
@@ -132,43 +118,3 @@ Most of this year's bigger AI "films" like Odysseus: The Fall have just been pal
 - [Meta’s Muse Charm is a little too cute](https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review) — *The Verge AI*
 - [Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor](https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor) — *Wiz Security Blog*
 - [Introducing Wiz Supply Chain Gateway](https://www.wiz.io/blog/introducing-wiz-supply-chain-gateway) — *Wiz Security Blog*
-- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips) — *Hugging Face Blog*
-- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) — *Hugging Face Blog*
-- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — *Hugging Face Blog*
-- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) — *Simon Willison (LLMs)*
-- [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) — *Simon Willison (LLMs)*
-- [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/) — *Simon Willison (LLMs)*
-- [Gemini in Chrome can now automatically apply saved AI skills](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/) — *TechCrunch AI*
-- [Google engineer resigns over ‘reckless pace of AI development’](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/) — *TechCrunch AI*
-- [Here is Jensen Huang’s plan to stop Nvidia chip diversion](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/) — *TechCrunch AI*
-- [Instinct brings its AI agent to Google Messages with RCS support](https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/) — *TechCrunch AI*
-- [Nvidia’s stock gives back its Huang bump entirely](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/) — *TechCrunch AI*
-- [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) — *The Hacker News*
-- [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) — *The Hacker News*
-- [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html) — *The Hacker News*
-- [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html) — *The Hacker News*
-- [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html) — *The Hacker News*
-- [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/) — *BleepingComputer*
-- [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) — *BleepingComputer*
-- [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) — *BleepingComputer*
-- [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/) — *BleepingComputer*
-- [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) — *BleepingComputer*
-- [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog) — *CISA Advisories*
-- [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01) — *CISA Advisories*
-- [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03) — *CISA Advisories*
-- [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05) — *CISA Advisories*
-- [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06) — *CISA Advisories*
-- [Sharing Isn't Caring: Break One System, Chill a Whole Industry](https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk) — *Dark Reading*
-- [Emperador Ransomware Attack Spills From One Company to Another](https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another) — *Dark Reading*
-- [Researchers Trick Offensive AI Agents Into Playing Video Games](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games) — *Dark Reading*
-- [Who Knew DNA Could Secure Data Storage?](https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage) — *Dark Reading*
-- [Glucose Monitor Bugs Could Open Door to Fatal Overdoses](https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses) — *Dark Reading*
-- [Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers](https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/) — *PYMNTS*
-- [Google Warns AI Fuels Surge in Romance Scams and Copycat Online Stores](https://www.pymnts.com/cybersecurity/fraud-prevention/2026/google-warns-ai-fuels-surge-in-romance-scams-and-copycat-online-stores/) — *PYMNTS*
-- [AI’s Latest Releases Target the Cost of Getting Work Done](https://www.pymnts.com/news/artificial-intelligence/2026/ais-latest-releases-target-the-cost-of-getting-work-done/) — *PYMNTS*
-- [Google’s new Gemini transcription models are built right into the app](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model) — *The Verge AI*
-- [Meet the man who designed Anthropic’s wild corporate structure](https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei) — *The Verge AI*
-- [Cryptography for normies](https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai) — *The Verge AI*
-- [Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling](https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing) — *The Verge AI*
-- [The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants) — *The Verge AI*
-- [Meet Wiz Dev Companion, security that works inside your coding agent](https://www.wiz.io/blog/introducing-wiz-dev-companion) — *Wiz Security Blog*
