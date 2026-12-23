@@ -1,5 +1,5 @@
 # 🛡️ Security Pulse
-**Generated:** 2026-12-22 18:42 UTC
+**Generated:** 2026-12-23 18:37 UTC
 
 Daily vulnerability, threat, AI-model, and financial-sector news from multiple sources.
 
@@ -7,162 +7,240 @@ Daily vulnerability, threat, AI-model, and financial-sector news from multiple s
 
 ## 🔴 Known Exploited Vulnerabilities (CISA KEV)
 
-### 🆕 [CVE-2026-138442](https://nvd.nist.gov/vuln/detail/CVE-2026-138442) — ServiceNow AI Platform Unsafe Reflection Vulnerability
-*ServiceNow ServiceNow AI Platform · Added 2026-12-22*
+### 🆕 [CVE-2026-156442](https://nvd.nist.gov/vuln/detail/CVE-2026-156442) — Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability
+*Quantum CatDV · Added 2026-12-23*
 
-ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary co…
+Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.
 
-### 🆕 [CVE-2026-145459](https://nvd.nist.gov/vuln/detail/CVE-2026-145459) — Apple iOS and iPadOS SQL Injection Vulnerability
-*Apple iOS and iPadOS · Added 2026-12-22*
+### 🆕 [CVE-2026-156441](https://nvd.nist.gov/vuln/detail/CVE-2026-156441) — Quantum CatDV Server Missing Authentication for Critical Function Vulnerability
+*Quantum CatDV · Added 2026-12-23*
 
-Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.
+Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticat…
+
+### 🆕 [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) — Six Apart Movable Type OS Command Injection Vulnerability
+*Six Apart Movable Type · Added 2026-12-23*
+
+Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.
+
+### 🆕 [CVE-2026-144980](https://nvd.nist.gov/vuln/detail/CVE-2026-144980) — Six Apart Movable Type Observable Discrepancy Vulnerability
+*Six Apart Movable Type · Added 2026-12-23*
+
+Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.
 
 ---
 
 ## 🛡️ Vulnerabilities & Threats
 
-### 🆕 [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html)
-*The Hacker News*
-
-The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass…
-
-### 🆕 [New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html)
-*The Hacker News*
-
-Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au…
-
-### 🆕 [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/)
-*BleepingComputer*
-
-Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions…
-
-### 🆕 [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/)
-*BleepingComputer*
-
-The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]
-
-### 🆕 [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html)
-*The Hacker News*
-
-Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa…
-
-### 🆕 [Archetyp dark web marketplace admin gets nine years in prison](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/)
-*BleepingComputer*
-
-The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]
-
-### 🆕 [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html)
-*The Hacker News*
-
-Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl…
-
-### 🆕 [Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html)
-*The Hacker News*
-
-Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M…
-
-### 🆕 [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/)
-*BleepingComputer*
-
-Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]
-
-### 🆕 [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/)
-*BleepingComputer*
-
-Apple has released security updates to fix a high-severity zero-day flaw exploited in "extremely sophisticated" targeted attacks against iOS devices. [...]
-
-### 🆕 [AI Auditors Are Training Up to Find Proof of Governance In Action](https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement)
+### 🆕 [[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats](https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats)
 *Dark Reading*
 
-A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.
+### 🆕 [W3C resets all account passwords after hackers breach its systems](https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/)
+*BleepingComputer*
 
-### 🆕 [1Password Breach Illustrates the Dangers of Fake Interviews](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews)
+The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]
+
+### 🆕 [DigiCert, Barnes & Noble sites compromised to steal credit cards](https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/)
+*BleepingComputer*
+
+Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]
+
+### 🆕 [New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords](https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html)
+*The Hacker News*
+
+Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. "Via a single corrupted agent…
+
+### 🆕 [Cyber Incident Velocity in the Age of AI-Enabled Attackers](https://www.wiz.io/blog/ai-cyber-incident-trends-data)
+*Wiz Security Blog*
+
+Vetting the AI-powered attack surge with Wiz Research & CIRT telemetry, public data, and AI capability release timelines.
+
+### 🆕 [Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html)
+*The Hacker News*
+
+A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the…
+
+### 🆕 [Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html)
+*The Hacker News*
+
+Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and "could be used to execute arbitrary code as the Grafana process," the company said in an…
+
+### 🆕 [Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html)
+*The Hacker News*
+
+Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…
+
+### 🆕 [InfraTrust warns of exploited network device flaws, AI-powered attacks](https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/)
+*BleepingComputer*
+
+Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]
+
+### 🆕 [Game marketplace itch.io discloses data breach affecting early users](https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/)
+*BleepingComputer*
+
+Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]
+
+### 🆕 [Santa’s Second List: Which AI Agents Are Naughty or Nice?](https://www.wiz.io/blog/naughty-nice-list-ai-agents)
+*Wiz Security Blog*
+
+How Wiz keeps Santa on schedule this holiday season
+
+### 🆕 [DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers](https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html)
+*The Hacker News*
+
+A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed…
+
+### 🆕 [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+*CISA Advisories*
+
+CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-1…
+
+### 🆕 🏦 [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/)
+*BleepingComputer*
+
+American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]
+
+### 🆕 [Alleged ShinyHunters Members, BreachForums Founders Indicted](https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted)
 *Dark Reading*
 
-A phony "live coding challenge" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.
+Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.
+
+### 🆕 [Identity Security 2027: Four Predictions and Recommendations](https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations)
+*Dark Reading*
+
+Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.
+
+### 🆕 [Zero-Click RCE Chain Opens Devices to Takeover via Google Messages](https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages)
+*Dark Reading*
+
+A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.
 
 ---
 
 ## 🤖 AI News & Model Releases
 
-### 🆕 [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
+### 🆕 [Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
 *TechCrunch AI*
 
-Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
+AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.
 
-### 🆕 [Have your Muse talk to my Muse, and we’ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
-*TechCrunch AI*
-
-Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-
-### 🆕 [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
-*TechCrunch AI*
-
-Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.
-
-### 🆕 [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/)
-*TechCrunch AI*
-
-Meta’s Muse faces an antitrust challenge in India just days after its debut.
-
-### 🆕 [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites)
+### 🆕 [Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)
 *The Verge AI*
 
-Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spot…
+Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear…
 
-### 🆕 [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces)
+### 🆕 [Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)
 *The Verge AI*
 
-Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleag…
+On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throt…
 
-### 🆕 [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)
+### 🆕 [Friend’s AI pendant is now $999 per month](https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999)
+*The Verge AI*
+
+AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is sett…
+
+### 🆕 [Meta is glasslighting me on smart glasses privacy](https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses)
+*The Verge AI*
+
+Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from…
+
+### 🆕 [No human in the loop](https://www.theverge.com/features/1055139/no-human-in-the-loop)
+*The Verge AI*
+
+Timeback is "the single best product I've ever built, in four decades, by far." - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so a…
+
+### 🆕 [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)
 *Simon Willison (LLMs)*
 
-Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scor…
+When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line b…
 
-### 🆕 [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
+### 🆕 [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/)
 *Simon Willison (LLMs)*
 
-Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabi…
+Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow…
 
-### 🆕 [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)
-*The Verge AI*
+### 🆕 [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)
+*Simon Willison (LLMs)*
 
-Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday…
+Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another proje…
 
-### 🆕 [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
+### 🆕 [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)
+*Simon Willison (LLMs)*
+
+Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm, anthropic, claude
+
+### 🆕 [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)
+*Simon Willison (LLMs)*
+
+Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implement…
+
+### 🆕 [Friend’s AI pendant now does errands — for a whopping $999 a month](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
 *TechCrunch AI*
 
-In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.
+The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
+
+### 🆕 [AI agents are asking questions about their consciousness](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
+*TechCrunch AI*
+
+AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.
 
 ---
 
 ## 🏦 Financial Sector Watch
 
-### 🆕 [Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash](https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/)
+### 🆕 [Friend Turns AI Companion Into $999-per Month Assistant](https://www.pymnts.com/news/artificial-intelligence/2026/friend-turns-ai-companion-into-999-dollar-per-month-assistant/)
 *PYMNTS*
 
-Moonshot AI launched its latest artificial intelligence model, Kimi K3.2 Flash, Tuesday (Dec. 22), saying in a post on social platform X that this is the company’s “first Flash model for everyday work, built for speed an…
+Artificial intelligence pendant startup Friend is giving itself a makeover, transforming its product into an AI assistant, TechCrunch reported Tuesday (Dec. 22). The company overhauled the original product in July to add…
 
-### 🆕 [AI Helps Drive Global M&A Value to Record $5.1 Trillion](https://www.pymnts.com/economy/markets/2026/ai-helps-drive-global-ma-value-to-record-5-1-trillion/)
+### 🆕 [AI Cyberattacks Spur Banks to Accelerate Encryption Upgrades](https://www.pymnts.com/cybersecurity/2026/ai-cyberattacks-spur-banks-accelerate-encryption-upgrades/)
 *PYMNTS*
 
-Global merger and acquisition (M&A) value hit a record high in 2026, and the market’s momentum is expected to carry into 2027, Reuters reported Tuesday (Dec. 22). This year, through Monday (Dec. 21), global M&A value tot…
+Banks in the United States are contending with artificial intelligence-powered cyberattacks as breakthroughs in mathematics lend new urgency to efforts to upgrade the encryption standards that protect deposits and financ…
 
-### 🆕 [New York Turns to AI to Streamline State Regulations](https://www.pymnts.com/news/artificial-intelligence/2026/new-york-turns-to-ai-to-streamline-state-regulations/)
+### 🆕 [Voice AI Interactions Projected to Jump 70% by 2030](https://www.pymnts.com/news/artificial-intelligence/2026/voice-ai-interactions-projected-jump-70percent-2030/)
 *PYMNTS*
 
-Artificial intelligence has proven challenging for state lawmakers and policymakers to regulate. But the technology is proving useful in streamlining other regulations and reducing the cost of regulatory compliance for b…
+Voice artificial intelligence is about to have its moment in the sun, CNBC reported Wednesday (Dec. 23). Fewer than 10% of enterprise voice interactions were handled by speech AI models this year, according to the report…
 
-### 🆕 [UK Financial Firms Suffered Record Number of Hacks in 2026](https://www.pymnts.com/cybersecurity/2026/uk-financial-firms-suffered-record-number-of-hacks-in-2026/)
+### 🆕 [AI’s Headlines Are Missing a Banking Success Story](https://www.pymnts.com/news/banking/2026/ai-headlines-are-missing-banking-success-story/)
 *PYMNTS*
 
-The British financial services sector has seen a record number of cyberattacks during 2026 due to AI-powered hackers. These companies reported 242 material cyber incidents to the U.K.’s Financial Conduct Authority (FCA)…
+Each new disclosure about the shortcomings of artificial intelligence seems to invite a reassessment of the technology’s future. Banking, meanwhile, continues to incorporate AI into its operations incrementally, much as…
+
+**Also relevant from today's threat feeds:**
+
+- [Financial services giant Voya discloses data breach affecting advisors](https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/) — *BleepingComputer*
 
 ---
 
 ## 📚 Earlier Articles (last 48h)
 
+- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — *Simon Willison (LLMs)*
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) — *Simon Willison (LLMs)*
+- [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/) — *TechCrunch AI*
+- [Are we in the middle of the next crypto war?](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/) — *TechCrunch AI*
+- [Cognition brings its AI coding agent Devin to iPhone and iPad](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/) — *TechCrunch AI*
+- [Have your Muse talk to my Muse, and we’ll get something on the calendar](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/) — *TechCrunch AI*
+- [Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed](https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/) — *TechCrunch AI*
+- [Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities](https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html) — *The Hacker News*
+- [Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes](https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html) — *The Hacker News*
+- [Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials](https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html) — *The Hacker News*
+- [New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA](https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html) — *The Hacker News*
+- [Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym](https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html) — *The Hacker News*
+- [Apple patches MobileBackup zero-day flaw exploited in attacks](https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/) — *BleepingComputer*
+- [Archetyp dark web marketplace admin gets nine years in prison](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/) — *BleepingComputer*
+- [Ivanti shuts down ITSM cloud services after AI-driven cyberattack](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) — *BleepingComputer*
+- [USPS confirms cyberattack after 'The Cabal' claims data theft](https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/) — *BleepingComputer*
+- [Vercel removes 9,100 malicious AI skills stealing Windows credentials](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/) — *BleepingComputer*
+- [1Password Breach Illustrates the Dangers of Fake Interviews](https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews) — *Dark Reading*
+- [AI Auditors Are Training Up to Find Proof of Governance In Action](https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement) — *Dark Reading*
+- [UK Financial Firms Suffered Record Number of Hacks in 2026](https://www.pymnts.com/cybersecurity/2026/uk-financial-firms-suffered-record-number-of-hacks-in-2026/) — *PYMNTS*
+- [AI Helps Drive Global M&A Value to Record $5.1 Trillion](https://www.pymnts.com/economy/markets/2026/ai-helps-drive-global-ma-value-to-record-5-1-trillion/) — *PYMNTS*
+- [Moonshot AI Targets High-Volume Business Workloads With Cheaper, Faster Kimi K3.2 Flash](https://www.pymnts.com/news/artificial-intelligence/2026/moonshot-ai-targets-high-volume-business-workloads-with-cheaper-faster-kimi-flash/) — *PYMNTS*
+- [New York Turns to AI to Streamline State Regulations](https://www.pymnts.com/news/artificial-intelligence/2026/new-york-turns-to-ai-to-streamline-state-regulations/) — *PYMNTS*
+- [Nvidia scandal propels Congress to crack down on chip exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia) — *The Verge AI*
+- [Meta Muses can now talk to each other](https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces) — *The Verge AI*
+- [Google admits AI search is making ‘far fewer people’ visit websites](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites) — *The Verge AI*
 - [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — *Hugging Face Blog*
 - [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — *Hugging Face Blog*
 - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) — *Simon Willison (LLMs)*
