@@ -1,5 +1,5 @@
 # 🛡️ Security Pulse
-**Generated:** 2026-12-30 23:27 UTC
+**Generated:** 2026-12-31 19:28 UTC
 
 Daily vulnerability, threat, AI-model, and financial-sector news from multiple sources.
 
@@ -7,211 +7,148 @@ Daily vulnerability, threat, AI-model, and financial-sector news from multiple s
 
 ## 🔴 Known Exploited Vulnerabilities (CISA KEV)
 
-### 🆕 [CVE-2026-107105](https://nvd.nist.gov/vuln/detail/CVE-2026-107105) — Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability
-*Trellix Trellix HX Console · Added 2026-12-30*
+### 🆕 [CVE-2026-160777](https://nvd.nist.gov/vuln/detail/CVE-2026-160777) — Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability
+*Halo Service Solutions HaloPSA · Added 2026-12-31*
 
-Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application au…
-
-### 🆕 🏦 [CVE-2026-149566](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) — Broadcom VMware vCenter OS Command Injection Vulnerability
-*Broadcom VMware vCenter · Added 2026-12-30*
-
-Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.
-
-### 🆕 [CVE-2026-13403](https://nvd.nist.gov/vuln/detail/CVE-2026-13403) — Trellix HX Console Server-Side Request Forgery Vulnerability
-*Trellix Trellix HX Console · Added 2026-12-30*
-
-Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and perm…
-
-### 🆕 [CVE-2026-107101](https://nvd.nist.gov/vuln/detail/CVE-2026-107101) — Trellix HX Console Authentication Bypass by Spoofing Vulnerability
-*Trellix Trellix HX Console · Added 2026-12-30*
-
-Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protec…
-
-### 🆕 🏦 [CVE-2026-94182](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) — PaperCut NG/MF Weak Authentication Vulnerability
-*PaperCut PaperCut NG/MF · Added 2026-12-30*
-
-PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality…
-
-### 🆕 🏦 [CVE-2026-160616](https://nvd.nist.gov/vuln/detail/CVE-2026-160616) — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability
-*PaperCut PaperCut NG/MF · Added 2026-12-30*
-
-PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.
-
-### 🆕 🏦 [CVE-2026-160618](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) — PaperCut MF External Control of File Name or Path Vulnerability
-*PaperCut NG/MF · Added 2026-12-30*
-
-PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.
-
-### 🆕 🏦 [CVE-2026-160619](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) — PaperCut MF Deserialization of Untrusted Data Vulnerability
-*PaperCut MF · Added 2026-12-30*
-
-PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.
+Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute…
 
 ---
 
 ## 🛡️ Vulnerabilities & Threats
 
-### 🆕 [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/)
+### 🆕 [Anthropic confirms failed cyberattacks amid Google AI breach](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/)
 *BleepingComputer*
 
-The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log…
+Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]
 
-### 🆕 🏦 [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/)
+### 🆕 [Vail Resorts data breach exposed personal info of 8.9 million guests](https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/)
 *BleepingComputer*
 
-Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]
+Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]
 
-### 🆕 [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/)
-*BleepingComputer*
-
-An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]
-
-### 🆕 [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html)
+### 🆕 [ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks](https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html)
 *The Hacker News*
 
-A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb…
+ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions p…
 
-### 🆕 [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html)
-*The Hacker News*
+### 🆕 [Zoho confirms data breach after hackers compromise employee accounts](https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/)
+*BleepingComputer*
 
-UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve…
+Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]
 
-### 🆕 [Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation)
+### 🆕 [Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security](https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security)
 *Dark Reading*
 
-The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.
+### 🆕 [The Good News: Cybersecurity's Bright Spots in 2026](https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026)
+*Dark Reading*
 
-### 🆕 [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/)
-*BleepingComputer*
+Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.
 
-The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]
-
-### 🆕 [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/)
-*BleepingComputer*
-
-Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]
-
-### 🆕 [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog)
+### 🆕 [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog)
 *CISA Advisories*
 
-CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-202…
+CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate…
 
-### 🆕 [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html)
+### 🆕 [GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html)
 *The Hacker News*
 
-Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat…
+GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. "Last night we became aware of a potential se…
 
-### 🆕 [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html)
+### 🆕 [Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html)
 *The Hacker News*
 
-An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr…
+Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breac…
 
-### 🆕 [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html)
+### 🆕 [CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html)
 *The Hacker News*
 
-The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities…
+The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilitie…
 
-### 🆕 [Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac)
-*Dark Reading*
+### 🆕 [Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices](https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html)
+*The Hacker News*
 
-Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.
+Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid pos…
+
+### 🆕 [New Vim flaw allows Linux, macOS command execution when opening files](https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/)
+*BleepingComputer*
+
+A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]
 
 ---
 
 ## 🤖 AI News & Model Releases
 
-### 🆕 [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
+### 🆕 [AI is coming up with math that even experts find strange](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
 *TechCrunch AI*
 
-Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.
+AI may be coming up with ideas of its own now, including a strange new kind of math.
 
-### 🆕 [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)
-*The Verge AI*
-
-The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing "a person familiar with the matter," the Financial Times reports t…
-
-### 🆕 [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing)
-*The Verge AI*
-
-Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The ch…
-
-### 🆕 [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)
-*Simon Willison (LLMs)*
-
-If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of th…
-
-### 🆕 [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)
-*The Verge AI*
-
-2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in…
-
-### 🆕 [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)
-*The Verge AI*
-
-After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automat…
-
-### 🆕 [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
-*Simon Willison (LLMs)*
-
-Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had. Tags: generati…
-
-### 🆕 [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)
-*Simon Willison (LLMs)*
-
-I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no…
-
-### 🆕 [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+### 🆕 [The AI graveyard: a running list of projects and startups that didn’t make it](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
 *TechCrunch AI*
 
-If you think anything is private anymore, ask Alexandr Wang how his day is going.
+From Apple's repeatedly delayed Siri AI to OpenAI's messy "super app" launch, here's a look at the AI projects that shut down or missed expectations.
 
-### 🆕 [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
-*TechCrunch AI*
-
-Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.
-
-### 🆕 [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording)
+### 🆕 [2026’s biggest power play](https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids)
 *The Verge AI*
 
-Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would "obviously" outrun their capabilities at some point, report…
+At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three ne…
 
 ---
 
 ## 🏦 Financial Sector Watch
 
-### 🆕 [Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions](https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/)
+### 🆕 [Five Governors Outline Policy Blueprint for AI Safety](https://www.pymnts.com/news/artificial-intelligence/2026/five-governors-outline-policy-blueprint-for-ai-safety/)
 *PYMNTS*
 
-Banks and FinTechs face a widening retention gap as seasoned generative artificial intelligence users move past experimentation and come to rely on AI models for money decisions, according to PYMNTS Intelligence. The Jul…
+Five governors are calling on governments to hold artificial intelligence developers liable for harm caused by their models, mandate independent safety testing and assert emergency authority to shut down dangerous system…
 
-### 🆕 [Google Helps Japan’s JCB Embrace Agentic Commerce](https://www.pymnts.com/news/artificial-intelligence/2026/google-helps-japans-jcb-embrace-agentic-commerce/)
+### 🆕 [112 Million Consumers Would Ask AI to Find BNPL for Essentials](https://www.pymnts.com/bnpl/2026/112-million-consumers-would-ask-ai-shopping-agents-to-find-bnpl-for-everyday-essentials/)
 *PYMNTS*
 
-Japanese payment brand JCB has formed an agentic commerce pact with Google Cloud. With this partnership, JCB will look into combining Google’s artificial intelligence (AI) and cloud technologies with its own payment netw…
+Groceries, utility bills and home services top the list of purchases for which Americans would ask an artificial intelligence shopping assistant to find a merchant offering buy now, pay later (BNPL). An estimated 112 mil…
 
-### 🆕 [Coinbase Says Flaw in Deposit Process Allowed $87.5 Million Hack](https://www.pymnts.com/cryptocurrency/2026/coinbase-says-flaw-in-deposit-process-allowed-87-5-million-hack/)
+### 🆕 [AI Is Already Negotiating Consumers’ Bills and Disputing Charges](https://www.pymnts.com/news/artificial-intelligence/2026/ai-is-already-negotiating-consumers-bills-disputing-charges/)
 *PYMNTS*
 
-The hacker who stole $87.5 million of Coinbase corporate funds on Friday (Dec. 25) exploited a flaw in how the company processes Solana deposits, Coinbase said in a Tuesday (Dec. 29) blog post. In the attack, the hacker…
+Many consumers are letting artificial intelligence move their money without even waiting for their go-ahead. For people struggling to deal with all their bills, AI agents could make the whole money movement process less…
 
-### 🆕 [French PM Says Country Being Tested by Cyberattacks](https://www.pymnts.com/cybersecurity/2026/french-pm-says-country-being-tested-by-cyberattacks/)
+### 🆕 [5 Ways AI Changed What B2B Companies Get Paid For](https://www.pymnts.com/news/b2b-payments/2026/5-ways-ai-changed-what-b2b-companies-get-paid-for/)
 *PYMNTS*
 
-France’s prime minister says the country is dealing with an unprecedented level of cyberattacks powered by AI. Sébastien Lecornu warned in a post on X Wednesday (Dec. 30) that the public should expect access to some digi…
-
-**Also relevant from today's threat feeds:**
-
-- [CVE-2026-149566 — Broadcom VMware vCenter OS Command Injection Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-149566) — *CISA KEV*
-- [CVE-2026-94182 — PaperCut NG/MF Weak Authentication Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-94182) — *CISA KEV*
-- [CVE-2026-160616 — PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-160616) — *CISA KEV*
-- [CVE-2026-160618 — PaperCut MF External Control of File Name or Path Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-160618) — *CISA KEV*
-- [CVE-2026-160619 — PaperCut MF Deserialization of Untrusted Data Vulnerability](https://nvd.nist.gov/vuln/detail/CVE-2026-160619) — *CISA KEV*
-- [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) — *BleepingComputer*
+One company’s payment inefficiency is often another company’s revenue stream. Artificial intelligence (AI) is making that a new reality for the B2B payments industry. Across a series of PYMNTS interviews with executives…
 
 ---
 
 ## 📚 Earlier Articles (last 48h)
 
+- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — *Simon Willison (LLMs)*
+- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — *Simon Willison (LLMs)*
+- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — *Simon Willison (LLMs)*
+- [Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/) — *TechCrunch AI*
+- [We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/) — *TechCrunch AI*
+- [How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/) — *TechCrunch AI*
+- [CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach](https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html) — *The Hacker News*
+- [Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds](https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html) — *The Hacker News*
+- [New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) — *The Hacker News*
+- [Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos](https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html) — *The Hacker News*
+- [Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html) — *The Hacker News*
+- [Apache Software Foundation discloses breach, resets credentials](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) — *BleepingComputer*
+- [Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes](https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/) — *BleepingComputer*
+- [NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography](https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/) — *BleepingComputer*
+- [Princess Cruises phishing emails use real customer booking data](https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/) — *BleepingComputer*
+- [Webinar: Why protecting passwords is no longer enough](https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/) — *BleepingComputer*
+- [CISA Adds Eight Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog) — *CISA Advisories*
+- [Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates](https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation) — *Dark Reading*
+- [Why One-Size-Fits-All AI Governance Fails in APAC](https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac) — *Dark Reading*
+- [Coinbase Says Flaw in Deposit Process Allowed $87.5 Million Hack](https://www.pymnts.com/cryptocurrency/2026/coinbase-says-flaw-in-deposit-process-allowed-87-5-million-hack/) — *PYMNTS*
+- [French PM Says Country Being Tested by Cyberattacks](https://www.pymnts.com/cybersecurity/2026/french-pm-says-country-being-tested-by-cyberattacks/) — *PYMNTS*
+- [Google Helps Japan’s JCB Embrace Agentic Commerce](https://www.pymnts.com/news/artificial-intelligence/2026/google-helps-japans-jcb-embrace-agentic-commerce/) — *PYMNTS*
+- [Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions](https://www.pymnts.com/news/artificial-intelligence/2026/seasoned-ai-users-trust-chatgpt-and-gemini-for-money-decisions/) — *PYMNTS*
+- [The year AI hacked it all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic) — *The Verge AI*
+- [Nvidia funded an explosion of AI companies — now it might leave them hanging](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing) — *The Verge AI*
+- [Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work](https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording) — *The Verge AI*
+- [Google pulls yet another Pixel AI feature that it hyped at launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature) — *The Verge AI*
+- [Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi) — *The Verge AI*
 - [AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/) — *TechCrunch AI*
 - [AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/) — *TechCrunch AI*
 - [Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/) — *TechCrunch AI*
